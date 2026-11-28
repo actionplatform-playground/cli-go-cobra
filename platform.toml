@@ -1,0 +1,18 @@
+[project]
+name = "cli-go-cobra"
+type = "cli"
+stack = "go"
+template = "cobra"
+ci = "github"
+language = "go"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/cli-go-cobra"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
